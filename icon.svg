@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ideaQueueGlass" x1="12" y1="5" x2="25" y2="21" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3C05A" />
+      <stop offset="1" stop-color="#D9772A" />
+    </linearGradient>
+  </defs>
+  <path d="M18 4.4c-4.42 0-8 3.54-8 7.9 0 2.6 1.28 4.6 3.02 5.98.5.4.82.98.92 1.6l.18 1.12h7.76l.18-1.12c.1-.62.42-1.2.92-1.6 1.74-1.38 3.02-3.38 3.02-5.98 0-4.36-3.58-7.9-8-7.9Z" fill="url(#ideaQueueGlass)" />
+  <path d="M14.6 11.9c.72 1.85 2.42 2.9 4.36 2.42" stroke="#FFF4DE" stroke-width="1.5" stroke-linecap="round" />
+  <rect x="13.7" y="23.2" width="8.6" height="2.1" rx="1.05" fill="#9A5317" />
+  <rect x="14.8" y="26.6" width="6.4" height="2.1" rx="1.05" fill="#9A5317" />
+  <rect x="15.9" y="30" width="4.2" height="1.9" rx="0.95" fill="#9A5317" />
+</svg>

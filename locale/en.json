@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Idea queue",
+    "description": "Keeps a per-session list of ideas and next steps beside the conversation. A bulb in the session header shows the number of open ideas and opens a floating panel on the right edge, where ideas are added with Enter and managed with pin, start-now, run-in-a-new-chat, done, reopen, and delete. Running one idea in a new chat opens a blank conversation in the same workspace with that idea already in the composer. Turning on Auto-continue lets an idle session start its next queued idea as a new turn, at most five in a row, only when the agent has no other pending input, and stops on a failed or interrupted turn. The model can also read and write the queue through the ideas tool. Queues are per session and stored in $DSH_HOME/idea-queue/state.json; nothing leaves the machine."
+  }
+}

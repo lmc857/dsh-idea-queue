@@ -1,0 +1,9 @@
+# dsh-idea-queue bundle patch: one Host row.
+#
+# The Client half is not a row: `package.json` declares it under `dsh.client`,
+# and the Web module system serves it in the browser. The Host row owns the
+# durable queue, the `/idea-queue/api` route, the `ideas` tool, and the
+# continuation driver.
+- insert:
+    - id: idea-queue
+      name: 'dsh-idea-queue'
